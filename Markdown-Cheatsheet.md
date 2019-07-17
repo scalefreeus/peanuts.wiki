@@ -1,6 +1,5 @@
-This is intended as a quick reference and showcase. For more complete info, see John Gruber's original spec and the Github-flavored Markdown info page.
-
-Note that there is also a Cheatsheet specific to Markdown Here if that's what you're looking for. You can also check out more Markdown tools.
+Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도록 만든 페이지입니다.
+좀 더 자세한 설명은 [Markdown Guide](https://www.markdownguide.org/basic-syntax/)를 참고하세요.
 
 **Table of Contents**
 Headers

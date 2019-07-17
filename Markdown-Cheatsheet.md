@@ -10,10 +10,10 @@ Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도�
 - [Code and Syntax Highlighting](#Code-and-Syntax-Highlighting)
 - [Tables](#tables)
 - [Blockquotes](#blockquotes)
-- [Inline HTML](#inline html)
-- [Horizontal Rule](#Horizontal Rule)
-- [Line Breaks](#line breaks)
-- [YouTube Videos](#youtube videos)
+- [Inline HTML](#inline-html)
+- [Horizontal Rule](#Horizontal-Rule)
+- [Line Breaks](#line-breaks)
+- [YouTube Videos](#youtube-videos)
 
 ## Headers ##
 ```

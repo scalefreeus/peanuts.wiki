@@ -15,7 +15,7 @@ Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도�
 [Line Breaks](https://naver.com)
 [YouTube Videos](https://naver.com)
 
-## Headers
+## Headers ##
 ```
 # H1
 ## H2

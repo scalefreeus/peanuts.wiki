@@ -4,17 +4,16 @@ Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도�
 ## Table of Contents
 - [Headers](#headers)
 - [Emphasis](#emphasis)
-
-[Lists](https://naver.com)
-[Links](https://naver.com)
-[Images](https://naver.com)
-[Code and Syntax Highlighting](https://naver.com)
-[Tables](https://naver.com)
-[Blockquotes](https://naver.com)
-[Inline HTML](https://naver.com)
-[Horizontal Rule](https://naver.com)
-[Line Breaks](https://naver.com)
-[YouTube Videos](https://naver.com)
+- [Lists](#lists)
+- [Links](#links)
+- [Images](#images)
+- [Code and Syntax Highlighting](#Code and Syntax Highlighting)
+- [Tables](#tables)
+- [Blockquotes](#blockquotes)
+- [Inline HTML](#inline html)
+- [Horizontal Rule](#Horizontal Rule)
+- [Line Breaks](#line breaks)
+- [YouTube Videos](#youtube videos)
 
 ## Headers ##
 ```

@@ -181,28 +181,23 @@ Inline `code` has `back-ticks around` it.
 ```
 Inline `code` has `back-ticks around` it.
 
-Blocks of code are either fenced by lines with three back-ticks ```, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
-
-```javascript
+Blocks of code are either fenced by lines with three back-ticks \`\`\`, or are indented with four spaces. I recommend only using the fenced code blocks -- they're easier and only they support syntax highlighting.
+```
+\`\`\`javascript
 var s = "JavaScript syntax highlighting";
 alert(s);
-```
+\`\`\`
  
-```python
+\`\`\`python
 s = "Python syntax highlighting"
 print s
-```
+\`\`\`
  
-```
+\`\`\`
 No language indicated, so no syntax highlighting. 
 But let's throw in a <b>tag</b>.
+\`\`\`
 ```
-var s = "JavaScript syntax highlighting";
-alert(s);
-s = "Python syntax highlighting"
-print s
-No language indicated, so no syntax highlighting in Markdown Here (varies on Github). 
-But let's throw in a <b>tag</b>.
 
 ## Tables
 Tables aren't part of the core Markdown spec, but they are part of GFM and Markdown Here supports them. They are an easy way of adding tables to your email -- a task that would otherwise require copy-pasting from another application.

@@ -2,8 +2,8 @@ Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도�
 좀 더 자세한 설명은 [Markdown Guide](https://www.markdownguide.org/basic-syntax/)를 참고하세요.
 
 ## Table of Contents
--[Headers](#headers)
--[Emphasis](#emphasis)
+- [Headers](#headers)
+- [Emphasis](#emphasis)
 
 [Lists](https://naver.com)
 [Links](https://naver.com)

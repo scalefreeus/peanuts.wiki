@@ -16,7 +16,7 @@ Horizontal Rule
 Line Breaks
 YouTube Videos
 
-# Headers
+## Headers
 ```
 # H1
 ## H2
@@ -259,7 +259,6 @@ Quote break.
 > This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote. 
 
 ## Inline HTML
----
 You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
 ```
 <dl>
@@ -279,7 +278,6 @@ You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
 </dl>
 
 ## Horizontal Rule
----
 ```
 Three or more...
 
@@ -310,7 +308,6 @@ ___
 Underscores
 
 ## Line Breaks
----
 My basic recommendation for learning how line breaks work is to experiment and discover -- hit <Enter> once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. "Markdown Toggle" is your friend.
 
 Here are some things to try out:
@@ -332,7 +329,6 @@ This line is only separated by a single newline, so it's a separate line in the 
 (Technical note: Markdown Here uses GFM line breaks, so there's no need to use MD's two-space line breaks.)
 
 ## YouTube Videos
----
 They can't be added directly but you can add an image with a link to the video like this:
 ```
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE

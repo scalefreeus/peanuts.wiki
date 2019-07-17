@@ -1,21 +1,21 @@
 Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도록 만든 페이지입니다.
 좀 더 자세한 설명은 [Markdown Guide](https://www.markdownguide.org/basic-syntax/)를 참고하세요.
 
-**Table of Contents**
-Headers
-Emphasis
-Lists
-Links
-Images
-Code and Syntax Highlighting
-Tables
-Blockquotes
-Inline HTML
-Horizontal Rule
-Line Breaks
-YouTube Videos
+## Table of Contents
+[Headers][headers title]
+[Emphasis][emphasis title]
+[Lists][lists title]
+[Links][links title]
+[Images][images title]
+[Code and Syntax Highlighting][code title]
+[Tables][tables title]
+[Blockquotes][blockquotes title]
+[Inline HTML][inline html title]
+[Horizontal Rule]
+[Line Breaks]
+[YouTube Videos]
 
-## Headers
+[headers title]: ## Headers
 ```
 # H1
 ## H2

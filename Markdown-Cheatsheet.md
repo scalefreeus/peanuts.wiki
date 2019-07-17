@@ -3,7 +3,6 @@ Markdown 사용법에 대해서 간단하게 이해하고 사용할 수 있도�
 
 ## Table of Contents
 [Headers](#headers)
-
 [Emphasis][]
 
 [Lists](https://naver.com)
